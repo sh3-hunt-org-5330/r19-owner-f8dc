@@ -6,4 +6,4 @@ def price(plan):
 
 
 def label(plan):
-    return "Plan: " + plan
+    return "Plan name: " + plan
