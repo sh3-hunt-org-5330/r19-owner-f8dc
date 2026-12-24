@@ -1,4 +1,4 @@
-RATES = {"basic": 10, "plus": 20}
+RATES = {"basic": 10, "plus": 5}
 
 
 def price(plan):
