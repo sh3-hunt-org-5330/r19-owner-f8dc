@@ -1,4 +1,4 @@
-RATES = {"basic": 10, "plus": 20}
+RATES = {"basic": 10, "plus": 5}
 
 
 def price(plan):
@@ -6,4 +6,4 @@ def price(plan):
 
 
 def label(plan):
-    return "Plan: " + plan
+    return "Plan name: " + plan
